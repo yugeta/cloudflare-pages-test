@@ -36,3 +36,4 @@ switch(document.readyState){
   default:
     window.addEventListener("DOMContentLoaded", (()=>{loadNotes()}))
 }
+console.log(22)
