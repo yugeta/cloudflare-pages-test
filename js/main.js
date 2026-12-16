@@ -1,4 +1,4 @@
-const API_URL = "https://YOUR-WORKER.workers.dev/";
+const API_URL = "https://cloudflare-pages-test.geta1972.workers.dev/";
 
 async function loadNotes() {
   const response = await fetch(API_URL);
