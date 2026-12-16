@@ -1,4 +1,4 @@
-const API_URL = "https://old-dawn-48de.geta1972.workers.dev/";
+const API_URL = "https://old-dawn-48de.geta1972.workers.dev/api/notes";
 
 async function loadNotes() {
   const response = await fetch(API_URL);
